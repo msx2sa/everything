@@ -57,3 +57,7 @@ Desktop.ini
 venv/
 __pycache__/
 *.pyc
+
+# Generated Arabic app copies
+/src/*-ar/
+/src/.arabic-*/
